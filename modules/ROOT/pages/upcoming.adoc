@@ -1,0 +1,9 @@
+= What We'll Sing
+:!page-pagination:
+
+The hymns planned for the coming Sundays and services, with their numbers in _Catholic Hymns Old & New_.
+Tap a hymn for its words, or a date for the printable hymn sheet.
+
+// UPCOMING
+
+For past Sundays, see xref:sundays/index.adoc[What we sang].

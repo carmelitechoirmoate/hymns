@@ -198,6 +198,16 @@
     })
     if (buttons.length && store.get('hymn-view') === 'sheet') show('sheet')
 
+    // What we'll sing: hide dates that have passed
+    var days = document.querySelectorAll('.upcoming-day')
+    if (days.length) {
+      var t = new Date(); var today = t.getFullYear() + '-' + String(t.getMonth() + 1).padStart(2, '0') + '-' + String(t.getDate()).padStart(2, '0')
+      var shown = 0
+      days.forEach(function (d) { var past = d.dataset.date < today; d.hidden = past; if (!past) shown++ })
+      var empty = document.querySelector('.upcoming-empty')
+      if (empty) empty.hidden = shown > 0
+    }
+
     // Home page: this phone's favourites
     var favBox = document.getElementById('my-favourites')
     if (favBox) {
