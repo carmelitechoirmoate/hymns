@@ -1,0 +1,8 @@
+= Sunday 29 November 2026
+:date: 2026-11-29
+:occasion: 1st Sunday of Advent, 10.30am Mass
+
+* xref:hymns/o-come-o-come-emmanuel.adoc[]
+* xref:hymns/loving-and-forgiving.adoc[]
+* xref:hymns/city-of-god.adoc[]
+* Mass setting: Sexton
