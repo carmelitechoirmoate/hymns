@@ -1,0 +1,8 @@
+= Listen: Hymn Playlist
+:!page-pagination:
+
+Practise along with performances of every hymn the choir sings.
+Recordings the choir has chosen are marked ★. For the rest, the link opens a YouTube search for that hymn.
+Know a good recording? Send the link to mailto:carmelitechoirmoate@gmail.com[carmelitechoirmoate@gmail.com] and it will be added here and on the hymn's page.
+
+// PLAYLIST
