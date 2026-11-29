@@ -1,5 +1,5 @@
 = The Holy City
-:composer: Words: Frederic Weatherly; Music: Stephen Adams
+:composer: Words: F. E. Weatherly; Music: Stephen Adams (1892)
 :hymnal-page: 
 :key: 
 :season: Christmas, Palm Sunday
@@ -9,10 +9,57 @@
 :audio: 
 :hardbreaks-option:
 
+Last night I lay asleeping,
+there came a dream so fair,
+I stood in old Jerusalem
+beside the temple there.
+I heard the children singing,
+and ever as they sang,
+methought the voice of angels
+from Heav'n in answer rang.
+Methought the voice of angels
+from Heav'n in answer rang.
+
 _Refrain_
 Jerusalem! Jerusalem!
 Lift up your gates and sing,
 Hosanna in the highest!
 Hosanna to your King!
 
-_Only the refrain is in the choir's notes so far._
+And then methought my dream was chang'd,
+the streets no longer rang,
+hush'd were the glad Hosannas
+the little children sang.
+The sun grew dark with mystery,
+the morn was cold and chill,
+as the shadow of a cross arose
+upon a lonely hill.
+As the shadow of a cross arose
+upon a lonely hill.
+
+Jerusalem! Jerusalem!
+Hark! how the angels sing,
+Hosanna in the highest!
+Hosanna to your King!
+
+And once again the scene was chang'd,
+new earth there seem'd to be,
+I saw the Holy City
+beside the tideless sea;
+the light of God was on its streets,
+the gates were open wide,
+and all who would might enter,
+and no one was denied.
+No need of moon or stars by night,
+or sun to shine by day,
+it was the new Jerusalem
+that would not pass away.
+It was the new Jerusalem
+that would not pass away.
+
+Jerusalem! Jerusalem!
+Sing, for the night is o'er!
+Hosanna in the highest,
+Hosanna for evermore!
+Hosanna in the highest,
+Hosanna for evermore!
