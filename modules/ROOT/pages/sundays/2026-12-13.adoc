@@ -1,0 +1,8 @@
+= Sunday 13 December 2026
+:date: 2026-12-13
+:occasion: 3rd Sunday of Advent (Gaudete)
+
+* Opening: xref:hymns/rejoice-in-the-lord-always.adoc[]
+* Communion: xref:hymns/holy-is-his-name.adoc[]
+* Closing: xref:hymns/go-tell-everyone.adoc[]
+* Mass setting: Sexton

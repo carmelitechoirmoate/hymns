@@ -2,7 +2,7 @@
 :date: 2026-11-29
 :occasion: 1st Sunday of Advent, 10.30am Mass
 
-* xref:hymns/o-come-o-come-emmanuel.adoc[]
-* xref:hymns/loving-and-forgiving.adoc[]
-* xref:hymns/city-of-god.adoc[]
+* Opening: xref:hymns/o-come-o-come-emmanuel.adoc[]
+* Communion: xref:hymns/loving-and-forgiving.adoc[]
+* Closing: xref:hymns/city-of-god.adoc[]
 * Mass setting: Feeley/Lawton or Sexton, for the sung Gloria, Alleluia, Holy Holy, Lamb of God and other Mass parts (https://www.youtube.com/watch?v=Hl1QOsDHR00[listen on YouTube^])

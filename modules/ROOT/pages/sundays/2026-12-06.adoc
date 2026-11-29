@@ -1,0 +1,8 @@
+= Sunday 6 December 2026
+:date: 2026-12-06
+:occasion: 2nd Sunday of Advent
+
+* Opening: xref:hymns/o-come-o-come-emmanuel.adoc[]
+* Communion: xref:hymns/bread-of-life.adoc[]
+* Closing: xref:hymns/our-god-reigns.adoc[]
+* Mass setting: Sexton

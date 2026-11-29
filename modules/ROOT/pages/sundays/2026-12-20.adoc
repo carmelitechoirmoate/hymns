@@ -1,0 +1,8 @@
+= Sunday 20 December 2026
+:date: 2026-12-20
+:occasion: 4th Sunday of Advent
+
+* Opening: xref:hymns/o-come-o-come-emmanuel.adoc[]
+* Communion: xref:hymns/let-there-be-peace-on-earth.adoc[]
+* Closing: xref:hymns/hail-holy-queen-enthroned-above.adoc[]
+* Mass setting: Sexton
