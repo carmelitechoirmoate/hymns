@@ -5,4 +5,4 @@
 * Opening: xref:hymns/o-come-o-come-emmanuel.adoc[]
 * Communion: xref:hymns/loving-and-forgiving.adoc[]
 * Closing: xref:hymns/city-of-god.adoc[]
-* Mass setting: Sexton, for the sung Gloria, Alleluia, Holy Holy, Lamb of God and other Mass parts (https://www.youtube.com/watch?v=Hl1QOsDHR00[listen on YouTube^])
+* Mass setting: xref:mass-settings.adoc#sexton[Sexton], for the sung Gloria, Alleluia, Holy Holy, Lamb of God and other Mass parts (https://www.youtube.com/watch?v=Hl1QOsDHR00[listen on YouTube^])

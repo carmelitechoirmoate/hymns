@@ -9,4 +9,4 @@
 * Offertory: xref:hymns/away-in-a-manger.adoc[]
 * Communion: xref:hymns/o-holy-night.adoc[]
 * Closing: xref:hymns/o-come-all-ye-faithful.adoc[]
-* Mass setting: Feeley
+* Mass setting: xref:mass-settings.adoc#feeley[Feeley]

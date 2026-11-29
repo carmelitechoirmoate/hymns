@@ -1,0 +1,41 @@
+= Mass Settings
+:!page-pagination:
+
+A _Mass setting_ is the music for the sung parts of the Mass that come back every week: the Gloria, the Gospel Acclamation (Alleluia), the Holy, Holy, the Memorial Acclamation, the Great Amen and the Lamb of God.
+The choir uses the same setting for several weeks at a time, so the congregation can learn it and join in.
+Each Sunday plan says which setting is being sung.
+
+[#sexton]
+== Sexton
+
+Mass settings by the Irish composer *Bernard Sexton*, who writes sacred, choral and liturgical music for church choirs and congregations in Ireland and abroad.
+His settings include the _Mass of Renewal_ (in _Sing the Mass: Anthology of Music for the Irish Church_), the _Mass of St Colman_ and _Aifreann Phobal Dé_.
+
+* Composer's website: https://www.bernardsexton.com[bernardsexton.com^]
+* https://www.youtube.com/watch?v=Hl1QOsDHR00[Listen on YouTube^]
+
+_Which of Bernard Sexton's settings the choir sings is still to be confirmed._
+
+[#feeley]
+== Feeley
+
+Used at Christmas 2025 (Midnight Mass and Christmas Day).
+_Details of this setting are still to be added._
+
+[#lawton]
+== Lawton
+
+A Mass setting by the Irish priest and composer Liam Lawton. Used on 22 November 2026 (Christ the King).
+_Details of this setting are still to be added._
+
+[#bodley]
+== Bodley
+
+A Mass setting by the Irish composer Seóirse Bodley. Used on 16 November 2025.
+_Details of this setting are still to be added._
+
+[#schutte]
+== Glory to God (Schutte)
+
+The Gloria from Dan Schutte's _Mass of Christ the Saviour_, sung at Christmas.
+See xref:hymns/glory-to-god-schutte.adoc[Glory to God] for the sheet music.

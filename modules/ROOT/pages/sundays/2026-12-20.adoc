@@ -5,4 +5,4 @@
 * Opening: xref:hymns/o-come-o-come-emmanuel.adoc[]
 * Communion: xref:hymns/let-there-be-peace-on-earth.adoc[]
 * Closing: xref:hymns/hail-holy-queen-enthroned-above.adoc[]
-* Mass setting: Sexton
+* Mass setting: xref:mass-settings.adoc#sexton[Sexton]

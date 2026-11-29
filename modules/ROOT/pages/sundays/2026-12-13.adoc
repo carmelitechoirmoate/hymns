@@ -5,4 +5,4 @@
 * Opening: xref:hymns/rejoice-in-the-lord-always.adoc[]
 * Communion: xref:hymns/my-soul-proclaims.adoc[]
 * Closing: xref:hymns/go-tell-everyone.adoc[]
-* Mass setting: Sexton
+* Mass setting: xref:mass-settings.adoc#sexton[Sexton]

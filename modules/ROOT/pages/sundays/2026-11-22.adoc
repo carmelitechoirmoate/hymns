@@ -5,4 +5,4 @@
 * xref:hymns/hail-redeemer.adoc[]
 * xref:hymns/how-great-thou-art.adoc[]
 * xref:hymns/shine-jesus-shine.adoc[]
-* Mass setting: Lawton Mass
+* Mass setting: xref:mass-settings.adoc#lawton[Lawton Mass]

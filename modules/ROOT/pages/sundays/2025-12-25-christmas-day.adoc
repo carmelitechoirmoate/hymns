@@ -9,4 +9,4 @@
 * Offertory: xref:hymns/hark-the-herald-angels-sing.adoc[]
 * Communion: xref:hymns/the-first-noel.adoc[]
 * Closing: xref:hymns/joy-to-the-world.adoc[]
-* Mass setting: Feeley
+* Mass setting: xref:mass-settings.adoc#feeley[Feeley]
