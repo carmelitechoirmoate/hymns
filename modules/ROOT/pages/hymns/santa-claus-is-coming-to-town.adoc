@@ -1,0 +1,13 @@
+= Santa Claus Is Coming to Town
+:composer: Music: J. Fred Coots; Words: Haven Gillespie (1934)
+:hymnal-page:
+:key:
+:season: Christmas
+:mass-part: Carol service
+:sheet-music:
+:youtube:
+:audio:
+:note: Sung as an excerpt in the Christmas medley.
+:hardbreaks-option:
+
+_Words to be added from the choir's own sheet. This song is still under copyright, so the words aren't copied in from the internet._

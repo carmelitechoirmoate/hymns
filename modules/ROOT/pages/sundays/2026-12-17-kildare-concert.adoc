@@ -1,0 +1,26 @@
+= Christmas Concert in Kildare 2026
+:date: 2026-12-17
+:occasion: Thursday 17 December 2026 at 7pm
+:sheet-style: booklet
+
+Members of the Moate Carmelite choir join a choir in Kildare for this Christmas concert.
+Tap a song for its words, sheet music and YouTube performances to practise with.
+*Print hymn sheet* prints the words as a booklet.
+
+* 1: xref:hymns/o-come-all-ye-faithful.adoc[Adeste Fideles]
+* 2: xref:hymns/in-the-bleak-midwinter.adoc[]
+* 3: xref:hymns/hail-mary-gentle-woman.adoc[]
+* 4: xref:hymns/christmas-lullaby.adoc[]
+* 5: xref:hymns/the-nativity-carol.adoc[]
+* 6: xref:hymns/o-holy-night.adoc[]
+* 7: xref:hymns/ding-dong-merrily-on-high.adoc[]
+* 8: xref:hymns/joy-to-the-world.adoc[]
+* 9: xref:hymns/silent-night.adoc[] _(with the NS choir)_
+* *Christmas medley* _(excerpts from each)_
+* 10: xref:hymns/winter-wonderland.adoc[]
+* 11: xref:hymns/white-christmas.adoc[]
+* 12: xref:hymns/santa-claus-is-coming-to-town.adoc[]
+* 13: xref:hymns/rudolph-the-red-nosed-reindeer.adoc[]
+* 14: xref:hymns/merry-xmas-everybody.adoc[]
+* *Finale*
+* 15: xref:hymns/happy-xmas-war-is-over.adoc[]
