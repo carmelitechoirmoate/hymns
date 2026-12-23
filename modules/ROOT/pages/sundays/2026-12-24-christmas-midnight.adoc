@@ -1,0 +1,11 @@
+= Christmas Midnight Mass 2026
+:date: 2026-12-24
+:occasion: Christmas Eve
+
+* Opening: xref:hymns/silent-night.adoc[]
+* Gloria: xref:hymns/glory-to-god-schutte.adoc[]
+* Gospel Acclamation: Alleluia
+* Offertory: xref:hymns/away-in-a-manger.adoc[]
+* Communion: xref:hymns/o-holy-night.adoc[]
+* Closing: xref:hymns/o-come-all-ye-faithful.adoc[]
+* Mass setting: xref:mass-settings.adoc#feeley[Feeley]
