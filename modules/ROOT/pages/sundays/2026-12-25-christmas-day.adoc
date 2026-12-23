@@ -1,0 +1,12 @@
+= Christmas Day 2026
+:date: 2026-12-25
+:occasion: The Nativity of the Lord
+
+* Opening: xref:hymns/joy-to-the-world.adoc[]
+* Gloria: xref:hymns/glory-to-god-schutte.adoc[]
+* Psalm: xref:hymns/silent-night.adoc[]
+* Gospel Acclamation: Alleluia
+* Offertory: xref:hymns/hark-the-herald-angels-sing.adoc[]
+* Communion: xref:hymns/the-first-noel.adoc[]
+* Closing: xref:hymns/o-come-all-ye-faithful.adoc[]
+* Mass setting: xref:mass-settings.adoc#feeley[Feeley]
